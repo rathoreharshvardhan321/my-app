@@ -1,0 +1,319 @@
+{
+  "site": {
+    "name": "SANKALP ACADEMY",
+    "subtitle": "by Rathore Sir",
+    "tagline": "Dream big. Learn smart. Rise with the best.",
+    "description": "Delhi's trusted destination for school foundations and competitive exams — smart classrooms, online + offline batches, and mentors who have shaped results for over two decades.",
+    "phoneDisplay": "+91 98910 02 704",
+    "phoneTel": "+919891002704",
+    "whatsapp": "919891002704",
+    "email": "sankalpacademy.org@gmail.com",
+    "instagramHandle": "sankalpacademy35",
+    "instagramUrl": "https://instagram.com/sankalpacademy35",
+    "canonicalUrl": "https://sankalpacademy.org",
+    "addressLines": [
+      "Plot No. 700-A, Opposite Nihal Garden",
+      "Anand Nagar, Laxmi Nagar, Sultanpuri, Kirari",
+      "Delhi — 110086"
+    ],
+    "hours": "Open daily · 9:00 AM – 9:00 PM",
+    "outcomeLine": "Structured teaching, regular tests, and mentorship focused on your child's growth — we're committed to outcomes you can measure.",
+    "topBarText": "JEE & CBSE 2025-26 admissions open",
+    "stickyBarText": "Limited seats for JEE & CBSE 2025-26 batches",
+    "hero": {
+      "badge": "Trusted by 500+ families in Delhi · 10+ years of excellence",
+      "headline": "Your Child's Journey to IIT, Top Colleges & Govt Jobs Starts Here",
+      "subline": "CBSE (Nursery-12) · JEE Preparation · Government Exams · Small batches · Expert faculty",
+      "trustPoints": [
+        "Free Demo Class",
+        "Max 15 per batch",
+        "4.8+ Parent Rating"
+      ],
+      "primaryCta": "Book Free Demo Class",
+      "secondaryCta": "Admission Enquiry",
+      "metrics": [
+        { "value": "500+", "label": "Students mentored" },
+        { "value": "10+", "label": "Years experience" },
+        { "value": "4.8", "label": "Parent rating" },
+        { "value": "15", "label": "Students per batch" }
+      ]
+    },
+    "whyChooseTitle": "Why 500+ Families Chose Sankalp Academy",
+    "whyChoose": [
+      {
+        "title": "Small Batches (Max 15)",
+        "text": "Personal attention for every student."
+      },
+      {
+        "title": "Concept-First Teaching",
+        "text": "Clear fundamentals before advanced problems."
+      },
+      {
+        "title": "Weekly Tests & Feedback",
+        "text": "Regular assessment with parent updates."
+      },
+      {
+        "title": "Doubt Support",
+        "text": "24/7 doubt sessions and revision support."
+      }
+    ],
+    "testimonialsTitle": "Students & Parents Love Sankalp Academy",
+    "testimonialsSubtitle": "Real feedback from our students and their families",
+    "testimonials": [
+      {
+        "name": "Anjali K.",
+        "role": "Parent · CBSE Class 10",
+        "quote": "Within 2 months of joining for CBSE, my son's scores improved. The small batch size and regular tests made the difference.",
+        "rating": 5
+      },
+      {
+        "name": "Rahul S.",
+        "role": "Student · JEE 2024",
+        "quote": "JEE prep at Sankalp was structured and effective. Mock tests, doubt sessions, and revision planning kept me on track.",
+        "rating": 5
+      },
+      {
+        "name": "Meenakshi P.",
+        "role": "Student · Govt exams",
+        "quote": "Govt exam preparation felt manageable here. The team focuses on improvement, not just lectures.",
+        "rating": 4
+      }
+    ],
+    "facultyTitle": "Expert Faculty",
+    "faculty": [
+      {
+        "name": "P. S. Rathore Sir",
+        "role": "Founder & Senior Faculty",
+        "speciality": "Physics & Mathematics · Classes 11-12"
+      },
+      {
+        "name": "Rachna Ma'am",
+        "role": "Primary Faculty",
+        "speciality": "Nursery to Class 5"
+      },
+      {
+        "name": "Nisha Ma'am",
+        "role": "Primary Faculty",
+        "speciality": "Nursery to Class 5"
+      },
+      {
+        "name": "Nishant Sir",
+        "role": "Middle School Faculty",
+        "speciality": "Classes 6 to 8"
+      },
+      {
+        "name": "Himesh Sir",
+        "role": "Mathematics Faculty",
+        "speciality": "Classes 9-10 Mathematics"
+      },
+      {
+        "name": "Preeti Ma'am",
+        "role": "English & SST Faculty",
+        "speciality": "Classes 9-10 English & Social Science"
+      },
+      {
+        "name": "Vishal Sir",
+        "role": "Science Faculty",
+        "speciality": "Classes 9-10 Science"
+      },
+      {
+        "name": "Ram Sir",
+        "role": "Chemistry Faculty",
+        "speciality": "Classes 11-12 Chemistry"
+      },
+      {
+        "name": "Anmol Sir",
+        "role": "Biology Faculty",
+        "speciality": "Classes 11-12 Biology"
+      },
+      {
+        "name": "Adesh Sir",
+        "role": "Humanities Faculty",
+        "speciality": "Classes 11-12 History & Political Science"
+      },
+      {
+        "name": "Sunil Sir",
+        "role": "Commerce Faculty",
+        "speciality": "Classes 11-12 Accountancy"
+      }
+    ],
+    "stats": [
+      { "value": "20+", "label": "Faculty members" },
+      { "value": "25+", "label": "Years of experience" },
+      { "value": "100%", "label": "Online & offline" }
+    ],
+    "features": [
+      "Smart classrooms with modern teaching aids",
+      "Online + offline batches — learn your way",
+      "Experienced faculty — average 25+ years in teaching",
+      "Regular tests, doubt counters, and parent updates"
+    ],
+    "faqsTitle": "Frequently asked questions",
+    "faqsSubtitle": "Admissions, batches, and fees — quick answers before you visit or call.",
+    "faqs": [
+      {
+        "question": "How do I book a free demo class?",
+        "answer": "Call us, WhatsApp, or submit the enquiry form on this site. We will suggest a batch and slot that fits your child’s class and goals."
+      },
+      {
+        "question": "What are the batch sizes?",
+        "answer": "We cap batches at 15 students so every learner gets attention, doubt support, and regular feedback."
+      },
+      {
+        "question": "Do you offer online and offline classes?",
+        "answer": "Yes. Several programs run in hybrid mode — attend at our Kirari centre or join live online with the same faculty and material."
+      },
+      {
+        "question": "When can I visit the centre?",
+        "answer": "We are open daily from 9:00 AM to 9:00 PM. Walk in for a campus tour, fee structure, and batch timings."
+      },
+      {
+        "question": "How are fees and instalments handled?",
+        "answer": "Fees vary by program and academic year. Confirm the latest structure, discounts, and instalment options at the centre — we keep billing transparent."
+      }
+    ],
+    "visitTitle": "Visit our centre",
+    "visitSubtitle": "Walk in for admissions, a campus tour, or to meet the faculty.",
+    "mapEmbedQuery": "Sankalp Academy Plot 700-A Anand Nagar Laxmi Nagar Sultanpuri Kirari Delhi 110086",
+    "courseFacultyTitle": "Class-wise faculty allocation",
+    "courseFaculty": [
+      {
+        "level": "Nursery to Class 5",
+        "subjects": "All major school subjects",
+        "faculty": "Rachna Ma'am, Nisha Ma'am"
+      },
+      {
+        "level": "Classes 6 to 8",
+        "subjects": "Core school subjects",
+        "faculty": "Nishant Sir"
+      },
+      {
+        "level": "Classes 9 to 10",
+        "subjects": "Mathematics",
+        "faculty": "Himesh Sir"
+      },
+      {
+        "level": "Classes 9 to 10",
+        "subjects": "English, Social Science",
+        "faculty": "Preeti Ma'am"
+      },
+      {
+        "level": "Classes 9 to 10",
+        "subjects": "Science",
+        "faculty": "Vishal Sir"
+      },
+      {
+        "level": "Classes 11 to 12",
+        "subjects": "Chemistry",
+        "faculty": "Ram Sir"
+      },
+      {
+        "level": "Classes 11 to 12",
+        "subjects": "Physics, Mathematics",
+        "faculty": "P. S. Rathore Sir"
+      },
+      {
+        "level": "Classes 11 to 12",
+        "subjects": "Biology",
+        "faculty": "Anmol Sir"
+      },
+      {
+        "level": "Classes 11 to 12",
+        "subjects": "History, Political Science",
+        "faculty": "Adesh Sir"
+      },
+      {
+        "level": "Classes 11 to 12",
+        "subjects": "Accountancy",
+        "faculty": "Sunil Sir"
+      }
+    ],
+    "library": {
+      "title": "Readers Club Library",
+      "subtitle": "Quiet study space at Sankalp Academy",
+      "description": "Students can choose AC and non-AC library seating with focused study support.",
+      "features": [
+        "AC and non-AC options available",
+        "Half-time and full-time plans",
+        "Disciplined and quiet reading environment",
+        "Limited seats only"
+      ],
+      "ctaText": "Book your library seat",
+      "ctaHref": "/contact"
+    }
+  },
+  "courses": [
+    {
+      "id": "nursery-to-5",
+      "title": "Nursery to Class 5 — All Subjects",
+      "blurb": "Foundation-focused teaching for early learners across all school subjects.",
+      "duration": "Monthly batches",
+      "pricing": {
+        "badge": "₹500",
+        "suffix": "per month",
+        "note": "Nursery to Class 5: ₹500 per month (all subjects)."
+      },
+      "accent": "from-emerald-400/20 to-cyan-500/20"
+    },
+    {
+      "id": "classes-6-8",
+      "title": "Classes 6 to 8",
+      "blurb": "Concept strengthening for middle school with subject-wise preparation.",
+      "duration": "Monthly batches",
+      "pricing": {
+        "badge": "₹700",
+        "suffix": "per subject · per month",
+        "note": "Classes 6 to 8: ₹700 per subject per month."
+      },
+      "accent": "from-teal-400/20 to-sky-500/20"
+    },
+    {
+      "id": "classes-9-10",
+      "title": "Classes 9 & 10",
+      "blurb": "Board-oriented and concept-first preparation with subject-specific mentoring.",
+      "duration": "Monthly / annual options",
+      "pricing": {
+        "badge": "₹500",
+        "suffix": "per subject · per month",
+        "note": "Classes 9 & 10: ₹500 per subject per month OR ₹5,000 per subject annually (session-wise)."
+      },
+      "accent": "from-indigo-400/20 to-violet-500/20"
+    },
+    {
+      "id": "classes-11-12",
+      "title": "Classes 11 & 12",
+      "blurb": "Subject-wise senior-secondary coaching for board and competitive alignment.",
+      "duration": "Monthly / annual options",
+      "pricing": {
+        "badge": "₹1,000",
+        "suffix": "per subject · per month",
+        "note": "Classes 11 & 12: ₹1,000 per subject per month OR ₹9,000 per subject annually (session-wise)."
+      },
+      "accent": "from-violet-400/20 to-fuchsia-500/20"
+    },
+    {
+      "id": "jee-main-advanced",
+      "title": "JEE Main & Advanced",
+      "blurb": "Rigorous prep with subject modules, test series, and problem-solving rigour aligned to the latest JEE pattern — for serious aspirants.",
+      "duration": "Full academic year",
+      "pricing": {
+        "badge": "₹50,000",
+        "suffix": "per year",
+        "note": "Per year — includes subject modules. Enquire at the centre for scholarships and test-series add-ons."
+      },
+      "accent": "from-amber-400/20 to-orange-500/20"
+    },
+    {
+      "id": "smart-hybrid",
+      "title": "Smart campus · Hybrid learning",
+      "blurb": "Experience tech-enabled classrooms plus flexible online access — same faculty, same rigour, whether you attend in person or from home.",
+      "duration": "Across all programs",
+      "pricing": {
+        "badge": "Included",
+        "suffix": "with enrollment",
+        "note": "Smart class infrastructure and hybrid access are part of enrolled programs — details vary by batch."
+      },
+      "accent": "from-sky-400/20 to-indigo-500/20"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #111827;
+  --card: #ffffff;
+  --card-border: #e5e7eb;
+  --brand-red: #c23b2a;
+  --brand-red-dark: #9a2f22;
+  --brand-dark: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-display);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-geist-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(194, 59, 42, 0.2);
+  color: #111827;
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #e4572e 0%, #c23b2a 45%, #8f2b1f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.shadow-card {
+  box-shadow:
+    0 0 0 1px rgba(17, 24, 39, 0.06) inset,
+    0 10px 28px -10px rgba(2, 6, 23, 0.14);
+}
+
+.shadow-card-hover {
+  box-shadow:
+    0 0 0 1px rgba(194, 59, 42, 0.24) inset,
+    0 14px 38px -16px rgba(194, 59, 42, 0.3);
+}
+
+.gradient-border-mask {
+  background: linear-gradient(135deg, rgba(228, 87, 46, 0.45), rgba(194, 59, 42, 0.35))
+    border-box;
+  border: 1px solid transparent;
+  background-clip: padding-box, border-box;
+}
